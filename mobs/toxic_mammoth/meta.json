@@ -1,0 +1,35 @@
+{
+ "id": "toxic_mammoth",
+ "name": "MAMMUTOX",
+ "author": "structalsup-soo",
+ "kind": "boss",
+ "tag": "mammouth mutant · 18 studs",
+ "accent": "#8dff2a",
+ "moves": {
+  "Attack": "plante le front au ras du sol, puis arrache ses défenses vers le haut en avançant d'un pas",
+  "Attack2": "dresse la trompe à la verticale au-dessus du crâne, tombe sur les genoux avant et l'abat droit devant comme un fléau",
+  "Attack3": "recule sur l'arrière-train, la trompe s'enroule, puis il la tend à l'horizontale et crache un long jet toxique qui le repousse",
+  "Hit": "ne recule pas : la tête part de côté, les oreilles claquent, il secoue l'échine et revient en soufflant",
+  "Death": "s'écroule sur les genoux avant, la poche toxique saute de sa bosse et retombe derrière ; il se relève une dernière fois, vacille, puis s'abat sur le flanc comme un mur",
+  "Special": "se ramasse, se cabre de toute sa hauteur sur les postérieurs, puis retombe : les antérieurs frappent le sol, onde toxique tout autour",
+  "Spawn": "arrive en chargeant du fond, freine des antérieurs en dérapant, puis se cabre à moitié et barrit, trompe au ciel"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 260,
+ "bones": 31,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Attack3",
+  "Hit",
+  "Death",
+  "Special",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "champi_mordeur",
+ "name": "Champi Mordeur",
+ "author": "structalsup-soo",
+ "kind": "mob",
+ "tag": "champignon mordeur · 4 studs",
+ "accent": "#4a1a7a",
+ "moves": {
+  "Idle": "trépigne sur place en petits rebonds nerveux, le chapeau tressaute en retard ; une fois par boucle il reste au sol, jette un œil de côté et claque deux fois des dents dans le vide",
+  "Walk": "sautille : se tasse sur son pied, bondit en avant, retombe en s'écrasant ; le chapeau décolle et retombe après lui",
+  "Run": "bonds longs et rasants, penché en avant, la gueule grande ouverte et la langue au vent",
+  "TurnL": "deux petits sauts sur place qui le font pivoter, le chapeau tourne en retard",
+  "TurnR": "deux petits sauts sur place qui le font pivoter, le chapeau tourne en retard",
+  "Attack": "se tasse en arrière, le chapeau rabattu comme un couvercle sur une gueule béante, puis plonge en avant et referme les mâchoires en touchant le sol ; revient à sa place d'un saut arrière",
+  "Attack2": "se visse à contresens, puis part en toupie sur son pied, deux tours, penché, toutes dents dehors : ça fauche tout autour ; il s'arrête étourdi, le chapeau finit de tourner sans lui",
+  "Hit": "envoyé en l'air en arrière comme une balle, le chapeau décolle et retombe de travers ; il revient d'un saut et s'ébroue",
+  "Death": "le coup le tasse : le chapeau saute comme un bouchon, culbute en l'air et retombe à l'envers devant lui, où il berce comme un bol ; chauve, il le regarde tomber, puis part à la renverse, raide, la mâchoire ouverte",
+  "Spawn": "seul le chapeau dépasse du sol, comme un champignon ordinaire ; il se soulève, deux yeux regardent à gauche, à droite, il se renfonce, puis jaillit de terre en vrille, retombe et claque deux fois des dents"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 63,
+ "bones": 8,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

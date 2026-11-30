@@ -1,0 +1,42 @@
+{
+ "id": "faucheuse_noire",
+ "name": "Faucheuse Noire",
+ "author": "structalsup-soo",
+ "kind": "boss",
+ "tag": "boss final · 29 studs · maîtresse des morts",
+ "accent": "#b98cff",
+ "moves": {
+  "Idle": "flotte en ondulant, son halo d'éclats noirs tourne lentement derrière sa tête et des flammes noires montent autour d'elle ; sa traîne roule en vagues lentes, les crânes de sa ceinture se balancent ; la tête claque d'un coup sec à gauche, puis à droite, la mâchoire claque",
+  "Walk": "glisse au ras du sol penchée en avant, la cape se gonfle et sa longue traîne noire glisse loin derrière elle",
+  "Run": "plonge presque à l'horizontale, la faux couchée en arrière, la capuche claque au vent, la cape et sa traîne filent à plat derrière elle comme une traînée de fumée",
+  "TurnL": "le crâne pivote d'abord d'un coup sec, le corps suit, la robe arrive en dernier",
+  "TurnR": "le crâne pivote d'abord d'un coup sec, le corps suit, la robe arrive en dernier",
+  "Attack": "descend la faux bas derrière elle, puis fauche en remontant devant elle d'un revers, la lame finit au-dessus de la tête",
+  "Attack2": "tend la faux à bout de bras sur le côté et fait un tour complet sur elle-même, la robe s'évase en corolle et la traîne balaie le sol tout autour d'elle",
+  "Hit": "la capuche part en arrière, la mâchoire claque, la cape se soulève, la robe se gonfle et se replie comme une ombre",
+  "Attack3": "tend sa griffe gauche vers le sol : les trois morts tombent de sous sa robe dans la terre, puis jaillissent l'un après l'autre en ligne droite devant elle, à mi-corps, les bras levés, et griffent vers l'avant à chaque coup de sa main ; elle referme le poing et ils replongent",
+  "Special2": "lève la griffe au-dessus d'elle comme une marionnettiste : les trois morts sont arrachés du sol et pendent en l'air, la tête ballante ; elle les fait tourner autour d'elle, les hisse plus haut, puis abat la main et ils s'écrasent en éventail devant elle avant d'être ravalés par la terre",
+  "Special": "s'élève, les quatre crânes de sa ceinture s'envolent en cercle autour d'elle de plus en plus loin dans la fumée, elle écarte les bras et ils éclatent en anneau puis reviennent",
+  "Death": "se fige et grelotte, les crânes de sa ceinture sautent un à un ; elle s'effondre en tournoyant comme un tourbillon de tissu, les trois morts qu'elle retenait basculent hors de la robe et s'écroulent autour du tas, son halo noir se couche à plat, la cape s'étale derrière, la faux tombe sur la robe vide, et le crâne roule hors de la capuche",
+  "Spawn": "fonce de très loin derrière, penchée en avant, freine d'un coup : la robe, la cape et sa traîne noire la dépassent ; elle fait tournoyer sa faux au-dessus d'elle, jette deux regards nerveux et crie"
+ },
+ "published": "2026-11-14 23:08",
+ "parts": 789,
+ "bones": 51,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Special",
+  "Attack3",
+  "Special2",
+  "Death",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

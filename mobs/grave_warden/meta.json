@@ -1,0 +1,25 @@
+{
+ "id": "grave_warden",
+ "name": "GRAVE WARDEN",
+ "author": "structalsup-soo",
+ "kind": "",
+ "tag": "gardien toxique · 10,5 studs",
+ "accent": "#8aff3a",
+ "moves": {},
+ "published": "2026-11-14 07:53",
+ "parts": 103,
+ "bones": 21,
+ "clips": [
+  "Idle",
+  "Walk",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Special",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

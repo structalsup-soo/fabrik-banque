@@ -1,0 +1,31 @@
+{
+ "id": "glutton",
+ "name": "GLUTTON-09",
+ "author": "structalsup-soo",
+ "kind": "",
+ "tag": "lab slime · 11,8 studs",
+ "accent": "#9cff3a",
+ "moves": {
+  "Attack": "lève la massue au-dessus de la cuve et l'abat droit devant",
+  "Attack2": "se cabre, gonfle et vomit un trait d'acide",
+  "Hit": "toute la masse tremble, le bocal cogne",
+  "Death": "la cuve éclate : le bocal saute, retombe derrière et roule ; la masse s'affaisse et s'étale",
+  "Special": "se met sous pression puis évacue tout autour"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 279,
+ "bones": 28,
+ "clips": [
+  "Idle",
+  "Move",
+  "Charge",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Special"
+ ],
+ "apercu": "apercu.png"
+}

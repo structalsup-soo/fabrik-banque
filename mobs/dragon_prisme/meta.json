@@ -1,0 +1,38 @@
+{
+ "id": "dragon_prisme",
+ "name": "DRAGON PRISME",
+ "author": "structalsup-soo",
+ "kind": "boss",
+ "tag": "dragon mythique arc-en-ciel · 20 studs",
+ "accent": "#ff5fc8",
+ "moves": {
+  "Idle": "campé sur ses pattes arrière, ailes à demi repliées, la couronne de cristaux tourne dans son dos ; sa tête part par à-coups d'oiseau à gauche puis à droite, la queue fouette, et une fois par boucle il claque des mâchoires en frissonnant des ailes",
+  "Walk": "trot de rapace, nerveux : le cou pompe d'avant en arrière à chaque pas, la queue tendue fait balancier, les ailes rebondissent",
+  "Run": "sprint ventre à terre : le cou et la tête tendus comme une lance, les ailes rabattues en flèche, la queue raide derrière lui",
+  "TurnL": "la queue claque d'abord à droite, les ailes s'entrouvrent, puis il saute des deux pattes et retombe tourné à gauche",
+  "TurnR": "la queue claque d'abord à gauche, les ailes s'entrouvrent, puis il saute des deux pattes et retombe tourné à droite",
+  "Attack": "le cou se replie en S au-dessus des épaules, la gueule s'ouvre, puis il frappe comme un serpent : la tête plonge droit devant jusqu'au sol et les mâchoires claquent",
+  "Attack2": "il se cabre, ailes grandes ouvertes, la tête au ciel et le cœur qui gonfle ; puis le cou se tend à l'horizontale, gueule béante, et il crache un souffle arc-en-ciel droit devant en balayant un peu, le recul le fait trembler",
+  "Special": "il s'accroupit, bat des ailes une fois et s'arrache du sol ; suspendu, il se roule en boule, puis pique et s'écrase sur ses pattes, les deux ailes plaquées au sol : l'onde part tout autour",
+  "Hit": "la tête est chassée sur sa droite, les ailes se lèvent d'instinct comme un bouclier, il recule d'un bloc ; puis il revient en claquant des mâchoires vers celui qui l'a touché",
+  "Death": "il se cabre de toute sa hauteur et rugit au ciel ; une aile lâche, puis l'autre, les genoux cèdent et il s'abat à plat ventre, le cou fouette le sol en dernier, la queue retombe ; sa couronne de cristaux reste suspendue une seconde, puis tombe à son tour et se couche devant lui",
+  "Spawn": "il descend du ciel en spirale, penché dans le virage, ailes grandes ouvertes, un tour et quart autour de son poste ; il se cabre pour freiner, se pose pattes en avant, replie les ailes, puis déploie tout et rugit"
+ },
+ "published": "2026-11-14 19:55",
+ "parts": 335,
+ "bones": 33,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Special",
+  "Hit",
+  "Death",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

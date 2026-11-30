@@ -1,0 +1,33 @@
+{
+ "id": "husk",
+ "name": "HUSK-04",
+ "author": "structalsup-soo",
+ "kind": "",
+ "tag": "lab slime · 9,7 studs",
+ "accent": "#f6dc58",
+ "moves": {
+  "Attack": "lève la lance et crache un long jet qui tremble",
+  "Attack2": "revers de lance, de droite à gauche",
+  "Hit": "repoussé, la combinaison claque, il titube",
+  "Death": "un sursaut, un pas de travers, puis la combinaison se vide et tombe à genoux",
+  "Special": "se plie en deux, se cambre et éclate par la visière",
+  "Spawn": "lâché d'en haut : chute molle, atterrissage lourd, puis il se déplie"
+ },
+ "published": "2026-11-14 07:53",
+ "parts": 163,
+ "bones": 21,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Special",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

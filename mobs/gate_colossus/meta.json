@@ -1,0 +1,38 @@
+{
+ "id": "gate_colossus",
+ "name": "GATE COLOSSUS",
+ "author": "structalsup-soo",
+ "kind": "mob",
+ "tag": "gardien de porte colosse · 11 studs",
+ "accent": "#e0a84a",
+ "moves": {
+  "Idle": "jambes écartées, il respire par les épaules ; de temps en temps il lève la hallebarde d'un coup sec et la laisse retomber, comme on frappe à une porte",
+  "Walk": "marche lourde, large comme la porte, chaque pas s'enfonce ; le bouclier avance en premier et le plumet tremble",
+  "Run": "charge basse, le bouclier pris en bélier, la hallebarde couchée devant lui",
+  "TurnL": "il pivote sur place en retenant le bouclier, le corps entier suit la hallebarde",
+  "TurnR": "il pivote sur place, la hallebarde tendue en barrière, les épaules en avant",
+  "Attack": "la hallebarde monte derrière l'épaule droite, puis il la fauche à hauteur de ventre de droite à gauche",
+  "Attack2": "le bras du bouclier se dresse au-dessus de la tête, puis le bouclier s'abat à plat devant lui et la terre répond",
+  "Special": "le heaume se fend en deux, la tête tourne lentement de gauche à droite et un anneau de feu sort de la visière",
+  "Hit": "le bouclier se lève d'instinct, la tête claque en arrière, le plumet fouette et il recule d'un pas",
+  "Death": "il tient son poste une seconde, le heaume tombe et roule sur le sol, puis les genoux cèdent et il se plie en avant sur le bouclier",
+  "Spawn": "lâché du haut de la porte : il tombe raide les bras écartés, s'écrase à genoux, puis se relève lourdement en levant le bouclier"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 184,
+ "bones": 22,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Special",
+  "Hit",
+  "Death",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

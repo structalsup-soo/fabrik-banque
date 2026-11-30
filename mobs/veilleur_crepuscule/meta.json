@@ -1,0 +1,36 @@
+{
+ "id": "veilleur_crepuscule",
+ "name": "Le Veilleur du Crépuscule",
+ "author": "structalsup-soo",
+ "kind": "pnj",
+ "tag": "PNJ d'ombre · 11 studs · muet, lent et lourd",
+ "accent": "#e9f4f4",
+ "moves": {
+  "Idle": "trop grand et trop fin, il ondule sur place comme une algue : le long cou dessine un huit, les bras pendent jusqu'aux genoux, les doigts s'ouvrent et se referment ; une fois par tour la tête se penche d'un coup sec sur l'épaule, comme un oiseau, et les trois éclats noirs qui flottent autour de lui tressaillent",
+  "Idle2": "lève une main devant son masque et regarde ses longs doigts se déplier ; il cueille l'éclat noir qui flotte à sa gauche, le fait tourner devant ses yeux blancs, la tête penchée, puis le relâche et le suit du regard pendant qu'il regagne sa place",
+  "Talk": "se plie à la taille pour descendre son masque à ta hauteur ; pas de bouche, alors la tête penche d'un côté puis de l'autre et ce sont ses mains qui parlent : paumes qui se tournent, doigts qui s'écartent, un long index qui désigne le ciel",
+  "Wave": "déplie très lentement un bras interminable au-dessus de sa tête, puis ne remue plus que le poignet et les doigts ; le cou s'incline du côté opposé, les mèches et les pans suivent en retard",
+  "Work": "il veille : s'accroupit très bas, pose le bout des doigts d'une main au sol et écoute, la tête de biais ; puis se redresse de toute sa hauteur, tourne le masque loin à gauche, loin à droite, pendant que ses trois éclats font la ronde autour de lui",
+  "Walk": "pas d'échassier, lents et lourds : le genou monte haut, le pied se pose à plat et le corps s'enfonce dessus ; le buste penché, le cou balance en retard, les bras traînent presque au sol, mèches et pans battent à contretemps",
+  "TurnL": "le masque se tourne d'abord, seul ; le corps suit à regret sur deux longs pas croisés, les bras et les mèches emportés vers l'extérieur",
+  "TurnR": "le masque se tourne d'abord, seul ; le corps suit à regret sur deux longs pas croisés, les bras et les mèches emportés vers l'extérieur",
+  "Spawn": "une ombre couchée à plat ventre sur le sol, le masque de côté : elle se relève d'un bloc, raide comme une planche, en pivotant sur les talons ; debout, elle bascule trop loin en arrière, se rattrape en jetant les bras devant elle, ils retombent, puis le masque se dévisse lentement vers toi et les éclats noirs montent du sol jusqu'à leur place",
+  "Death": "il se raidit, le masque au ciel, et ses pieds quittent le sol : il flotte, les bras en croix ; alors il se défait par le haut, en éclats — les trois éclats, les pans, la crête, puis la tête montent en tournant et s'immobilisent en l'air ; le corps sans tête reste suspendu, les bras et les jambes retombent, vidés"
+ },
+ "published": "2026-11-17 23:20",
+ "parts": 303,
+ "bones": 34,
+ "clips": [
+  "Idle",
+  "Idle2",
+  "Talk",
+  "Wave",
+  "Work",
+  "Walk",
+  "TurnL",
+  "TurnR",
+  "Spawn",
+  "Death"
+ ],
+ "apercu": "apercu.png"
+}

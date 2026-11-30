@@ -1,0 +1,38 @@
+{
+ "id": "gate_guardian",
+ "name": "GATE GUARDIAN",
+ "author": "structalsup-soo",
+ "kind": "mob",
+ "tag": "gardien de porte · 7,2 studs",
+ "accent": "#d2a93a",
+ "moves": {
+  "Idle": "jambes écartées, bras ouverts, il respire par les épaules ; de temps en temps il cogne le talon de sa hallebarde au sol, comme on frappe à une porte",
+  "Walk": "marche lourde en canard, épaules larges qui roulent, bouclier qui avance en premier",
+  "Run": "charge penchée en avant, bouclier devant, hallebarde traînée en arrière",
+  "TurnL": "pivote sur ses talons, l'épaule en tête, le bouclier balaie le passage",
+  "TurnR": "pivote sur ses talons, la hallebarde tourne comme une barrière",
+  "Attack": "la hallebarde part loin derrière l'épaule, il se tord, puis un balayage horizontal en travers de tout le passage",
+  "Attack2": "le bras du bouclier se dresse au-dessus de la tête puis écrase le bouclier au sol : une onde de choc file droit devant",
+  "Hit": "le bouclier se lève d'instinct, la tête claque en arrière, le plumet fouette",
+  "Death": "il se fige à son poste, ses mains lâchent peu à peu bouclier puis hallebarde, et il s'abat raide en arrière comme une porte qui tombe",
+  "Special": "il s'accroupit large, bondit et tourne sur lui-même, hallebarde et bouclier tendus : une toupie qui nettoie tout autour",
+  "Spawn": "statue agenouillée devant la porte : la tête se relève, il s'arrache du sol en s'appuyant sur sa hallebarde, cogne le talon par terre et ouvre les bras en grand"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 217,
+ "bones": 24,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Special",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

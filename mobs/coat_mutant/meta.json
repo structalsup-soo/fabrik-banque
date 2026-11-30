@@ -1,0 +1,26 @@
+{
+ "id": "coat_mutant",
+ "name": "Mutant au Manteau",
+ "author": "structalsup-soo",
+ "kind": "",
+ "tag": "mutant · 10,5 studs",
+ "accent": "#ff3a22",
+ "moves": {},
+ "published": "2026-11-14 07:53",
+ "parts": 355,
+ "bones": 35,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Special",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "dagues_assassin",
+ "name": "Dagues d'assassin",
+ "author": "structalsup-soo",
+ "kind": "arme",
+ "tag": "arme · commune · deux dagues de 3,6 studs",
+ "accent": "#0db33a",
+ "moves": {
+  "Attack": "la dague droite passe à gauche, se couche à plat et revient en revers, tranchant en avant ; la gauche se retourne pointe en bas pour couvrir",
+  "Attack2": "les deux pointes se couchent, reculent aux hanches, puis piquent l'une après l'autre : la gauche vite, la droite plus loin",
+  "Hit": "un coup tombe sur les lames croisées : elles reculent en X serré, vibrent l'une contre l'autre, la droite est déviée d'un quart de tour",
+  "Death": "les mains invisibles s'ouvrent : la droite saute, fait un tour et demi et se plante pointe en terre en vibrant ; la gauche tombe à plat, rebondit et tournoie au sol jusqu'à s'arrêter",
+  "Spawn": "lancées de derrière l'une après l'autre en tournant sur elles-mêmes, chacune s'arrête net en l'air comme saisie au vol, puis elles se croisent en X d'un claquement"
+ },
+ "published": "2026-11-17 21:04",
+ "parts": 136,
+ "bones": 7,
+ "clips": [
+  "Idle",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}

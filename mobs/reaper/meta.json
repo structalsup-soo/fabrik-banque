@@ -1,0 +1,31 @@
+{
+ "id": "reaper",
+ "name": "Hollow Reaper",
+ "author": "structalsup-soo",
+ "kind": "",
+ "tag": "épouvantail · 7,8 studs",
+ "accent": "#ffd24a",
+ "moves": {
+  "Attack": "arme la faux, la claque en travers, se replace",
+  "Attack2": "se ramasse, plante le crochet à plat devant lui et le ramène",
+  "Hit": "gros recul, la paille frémit, il se replace",
+  "Death": "un sursaut, il titube, les genoux lâchent : il pend comme un pantin aux fils coupés",
+  "Special": "rassemble, lève la faux au-dessus de la tête, charge et l'abat"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 256,
+ "bones": 22,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Hit",
+  "Death",
+  "Special"
+ ],
+ "apercu": "apercu.png"
+}

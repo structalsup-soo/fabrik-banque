@@ -1,0 +1,40 @@
+{
+ "id": "mammouth_mutant",
+ "name": "Mammouth Mutant",
+ "author": "structalsup-soo",
+ "kind": "boss",
+ "tag": "boss mutant toxique · 16 studs",
+ "accent": "#7dff2a",
+ "moves": {
+  "Idle": "souffle lourd, la trompe pend et se balance ; une fois par boucle il gratte deux fois le sol de l'antérieur droit, tête basse",
+  "Walk": "amble à quatre temps, une patte après l'autre, la bosse et les kystes arrivent en retard",
+  "Run": "charge au trot, tête basse, défenses en avant, trompe relevée, queue dressée",
+  "TurnL": "pivote sur place en levant les quatre pattes l'une après l'autre, la tête part la première",
+  "TurnR": "pivote sur place en levant les quatre pattes l'une après l'autre, la tête part la première",
+  "Attack": "arme la tête basse sur sa droite, puis fauche tout le devant de ses défenses, de droite à gauche ; la trompe part à l'opposé",
+  "Attack2": "se cale en arrière, tend la trompe à l'horizontale comme un canon et crache un long jet toxique qui le fait reculer par à-coups",
+  "Special": "se cabre debout sur les postérieurs, bat l'air des antérieurs, puis retombe de tout son poids : onde toxique tout autour",
+  "Hit": "la tête est chassée sur sa droite, un antérieur recule, il s'ébroue et souffle par la trompe",
+  "Death": "titube en arrière, l'arrière-train lâche : il s'assoit lourdement, lève la trompe pour un dernier barrissement faible, puis les antérieurs cèdent ; il s'abat à plat ventre, la défense de cristal casse net sur le sol et vole au loin, les tentacules retombent l'un après l'autre",
+  "Spawn": "sort de terre : la trompe dressée et les défenses percent d'abord, il hisse l'avant-train, arrache ses postérieurs du sol, puis s'ébroue de tout le corps",
+  "Enrage": "martèle le sol d'un antérieur puis de l'autre, secoue la tête et barrit : les tentacules se dressent, les kystes gonflent"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 331,
+ "bones": 36,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Special",
+  "Hit",
+  "Death",
+  "Spawn",
+  "Enrage"
+ ],
+ "apercu": "apercu.png"
+}

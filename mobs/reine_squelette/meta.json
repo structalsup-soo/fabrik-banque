@@ -1,0 +1,38 @@
+{
+ "id": "reine_squelette",
+ "name": "REINE DES SQUELETTES",
+ "author": "structalsup-soo",
+ "kind": "boss",
+ "tag": "boss squelette · 18 studs",
+ "accent": "#3f66ee",
+ "moves": {
+  "Idle": "voûtée, les griffes pendantes qui se crispent, elle respire par les côtes ; une fois par boucle son crâne se casse d'un coup sur l'épaule, puis la mâchoire claque dans le vide",
+  "Walk": "marche de rôdeuse, rapide, genoux hauts, les bras tenus devant elle griffes ouvertes ; le crâne tique de droite à gauche à chaque pas",
+  "Run": "ruée : le buste couché en avant, les deux bras jetés en arrière, le crâne tendu gueule ouverte, les haillons à l'horizontale",
+  "TurnL": "le crâne se dévisse d'abord vers la gauche, puis tout le corps le rattrape en pivotant sur le pied gauche",
+  "TurnR": "le crâne se dévisse d'abord vers la droite, puis tout le corps le rattrape en pivotant sur le pied droit",
+  "Attack": "elle se cambre, les bras ouverts en croix, griffes écartées, puis se jette d'un pas et referme les deux mains en ciseaux devant elle",
+  "Attack2": "elle se renverse en arrière, gueule béante, puis fouette le buste : son crâne se décroche du cou, file droit devant en claquant des dents, mord, et revient se poser sur les vertèbres",
+  "Special": "elle lève les griffes au ciel, tombe à genoux et les plante dans le sol ; sa cage thoracique s'ouvre comme une gueule, le cœur à nu, elle hurle la tête renversée et l'onde part tout autour",
+  "Hit": "le coup lui fait faire un tour complet au crâne sur ses vertèbres, la couronne en retard ; elle recule d'un pied, les bras jetés en l'air",
+  "Death": "elle se fige en hurlant, craque à la taille : le buste glisse en arrière et s'écrase sur le dos, le crâne se détache et roule sur le côté ; ses jambes restent debout seules, tremblent, puis tombent à genoux",
+  "Spawn": "un tas d'os : les jambes se déplient seules, le buste tombe du ciel et s'emboîte sur le bassin, les deux bras sautent du sol jusqu'aux épaules, le crâne bondit en dernier, se visse d'un tour, et elle hurle"
+ },
+ "published": "2026-11-14 07:52",
+ "parts": 343,
+ "bones": 30,
+ "clips": [
+  "Idle",
+  "Walk",
+  "Run",
+  "TurnL",
+  "TurnR",
+  "Attack",
+  "Attack2",
+  "Special",
+  "Hit",
+  "Death",
+  "Spawn"
+ ],
+ "apercu": "apercu.png"
+}
